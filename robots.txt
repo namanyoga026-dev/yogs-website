@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://namanyoga.com/sitemap.xml
