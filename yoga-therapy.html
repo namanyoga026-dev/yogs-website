@@ -2,7 +2,7 @@
 <html lang="hi">
 <head>
   <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
   <title>योग थेरेपी: कमर दर्द, बीपी, माइग्रेन के लिए योग | नमन योग</title>
   <meta name="description" content="कमर दर्द, गर्दन दर्द, हाई बीपी, डायबिटीज, थायरॉइड और माइग्रेन में कौन से योग अभ्यास मदद कर सकते हैं और क्या सावधानी रखें। नमन से हिंदी में सलाह लें।">
   <link rel="canonical" href="https://namanyoga.com/yoga-therapy.html">
@@ -23,6 +23,7 @@
   <link rel="preload" href="assets/fonts/anek-devanagari.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="css/site.css">
   <script>document.documentElement.classList.add('js')</script>
+  <script src="js/particles.js" defer></script>
   <script src="js/site.js" defer></script>
   <script type="application/ld+json">
 {
@@ -139,6 +140,7 @@
 
   <main id="main">
     <div class="page-top">
+      <canvas class="page-top__fig" data-fig="janushirasana" aria-hidden="true"></canvas>
       <div class="wrap">
         <nav class="crumbs" aria-label="आप यहां हैं"><ol><li><a href="index.html">होम</a></li><li aria-current="page">योग थेरेपी</li></ol></nav>
         <h1>योग थेरेपी: अपनी समस्या के अनुसार योग</h1>
@@ -150,6 +152,7 @@
         <h2>किस समस्या में कौन सा योग अभ्यास</h2>
         <p class="lead">यहां आम अभ्यास और ज़रूरी सावधानियां दी गई हैं। आपके लिए सही क्रम बातचीत के बाद तय होगा।</p>
         <div class="note"><p><strong>ज़रूरी बात:</strong> योग किसी बीमारी के इलाज का विकल्प नहीं है। अपनी दवा जारी रखें और नया अभ्यास शुरू करने से पहले डॉक्टर से पूछें। गर्भावस्था, हाल की सर्जरी या दिल की बीमारी में यह और भी ज़रूरी है।</p></div>
+        <div class="chips" id="care-filter" role="group" aria-label="अपनी समस्या चुनें"></div>
         <div class="care">
           <section id="kamar-dard">
             <h3>कमर दर्द</h3>
@@ -254,6 +257,7 @@
           </address>
         </div>
       </div>
+      <p class="foot__mark" aria-hidden="true">नमन योग</p>
       <p class="foot__end">© 2026 नमन योग कक्षाएं। सर्वाधिकार सुरक्षित।</p>
     </div>
   </footer>
